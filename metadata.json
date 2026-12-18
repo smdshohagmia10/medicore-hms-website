@@ -1,0 +1,6 @@
+{
+  "name": "MediCore HMS",
+  "description": "Enterprise hospital management platform for clinical operations, scheduling, medical records, prescriptions, and billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
